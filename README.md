@@ -122,6 +122,7 @@ Use the official [security and privacy guide](https://docs.x.ai/grok-bot/approva
 - **[beta]** [Cursor MCP Documentation](https://cursor.com/docs/mcp) - Official Model Context Protocol documentation for Cursor.
 - **[beta]** [Computer and Apps](https://docs.x.ai/grok-bot/computer-and-apps) - Computer use, app control, and MCP integration guide.
 - **[beta]** [Cursor Plugin Connection Guide](https://cursor.com/help/grok-bot/connect-plugins) - Covers MCP server integration with Grok Bot.
+- **[beta]** [grokbot-dock](https://github.com/lucioamor/grokbot-dock) by [lucioamor](https://github.com/lucioamor) - CLI, plugins and MCP server that let local coding agents ask Grok Bot through a routine webhook and pick up the answer later from a shared inbox. Apache-2.0.
 
 <br>
 
